@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+.form-container {
+  width: 350px;
+  margin: 40px auto;
+  padding: 80px;
+  border-radius: 12px;
+  background: #c4c0c0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+input,
+select {
+  width: 100%;
+  padding: 4px;
+  margin: 8px 0;
+  border: 2px solid #2c2b2c;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+/* Default input box colour */
+input,
+select {
+  background-color: #ffffff;
+}
+
+input:focus,
+select:focus {
+  border-color: #95ff9e; 
+  background-color: #e8f5e9; 
+}
+
+/* Error input highlight */
+.error + input,
+.error + select {
+  border-color: #dd1f1f;
+  background-color: #ffebee;
+}
+
+/* Success message */
+.success {
+  color: green;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+
+.gender {
+  display: flex;
+  justify-content: space-around;
+  margin: 10px 0;
+}
+
+.terms {
+  display: block;
+  margin: 10px 0;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #28a745;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #8d8d8a;
+}
+
+.error {
+  color: rgb(185, 51, 51);
+  font-size: 14px;
+  margin: -5px 0 10px 0;
+}
+
+.success {
+  color: rgb(236, 21, 21);
+  font-weight: bold;
+  text-align: center;
+  margin-top: 15px;
+}
